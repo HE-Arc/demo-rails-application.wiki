@@ -1,7 +1,7 @@
 # Installation on Windows.
 
 1. Download this repo as a ZIP
-2. Extract it as ror somewhere
+2. Extract it as `ror` somewhere
 3. Open Kinematic
 4. Open Docker CLI (from the bottom left-hand corner)
 5. go into the ror folder
@@ -12,4 +12,4 @@
 10. get the IP `docker-machine.exe ip default`
 11. open a browser and visit this ip address on port 3000
 
-Et voilà
+Et voilà!
