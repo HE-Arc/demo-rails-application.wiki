@@ -2,7 +2,7 @@
 
 1. Download this repo as a ZIP
 2. Extract it as `ror` somewhere
-3. Open Kitematic
+3. Open [Kitematic](https://kitematic.com/)
 4. Open Docker CLI (from the bottom left-hand corner)
 5. go into the ror folder
 6. `docker-compose.exe build`
